@@ -249,7 +249,7 @@ export default function Home() {
             </p>
             <div className="mt-10 flex flex-wrap justify-center gap-3">
               <Button href={`mailto:${profile.email}`}>Escríbeme ↗</Button>
-              <Button href={profile.cv} variant="ghost-dark">
+              <Button href={profile.cv} variant="ghost-dark" external>
                 CV
               </Button>
               <Button href={profile.github} variant="ghost-dark" external>

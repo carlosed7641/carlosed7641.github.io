@@ -5,8 +5,7 @@ export const profile = {
   email: "carlosed7641@gmail.com",
   github: "https://github.com/carlosed7641",
   linkedin: "https://www.linkedin.com/in/carlos-castro-reales",
-  // Pendiente: poner el PDF en public/ y cambiar a "/cv-carlos-castro-reales.pdf"
-  cv: "#contacto",
+  cv: "https://drive.google.com/file/d/1mIOF0SGKed8Zi09EY1Wyb4Qs9_uN6P1v/view",
 };
 
 export const navLinks = [
