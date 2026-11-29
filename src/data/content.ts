@@ -72,6 +72,7 @@ type Project = {
   text: string;
   repo: string;
   demo?: string;
+  demoLabel?: string; // texto del enlace de demo (por defecto "Demo")
 };
 
 export const projects: Project[] = [
@@ -93,6 +94,8 @@ export const projects: Project[] = [
     title: "Second Brain",
     text: "Pregúntale en lenguaje natural a tus contratos, PDFs y recibos. Combina vectores y full-text con RRF, y responde citando el documento y la página.",
     repo: "https://github.com/carlosed7641/second-brain",
+    demo: "https://github.com/carlosed7641/second-brain/releases/latest",
+    demoLabel: "Descargar demo",
   },
   {
     meta: "Google APIs · Claude · Prisma",
