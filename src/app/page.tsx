@@ -164,7 +164,7 @@ export default function Home() {
                   <p className="mt-3 flex-1 text-[14.5px] leading-relaxed text-muted">{p.text}</p>
                   <div className="mt-6 flex gap-5">
                     <ArrowLink href={p.repo}>Código</ArrowLink>
-                    {p.demo && <ArrowLink href={p.demo}>Demo</ArrowLink>}
+                    {p.demo && <ArrowLink href={p.demo}>{p.demoLabel ?? "Demo"}</ArrowLink>}
                   </div>
                 </article>
               </Reveal>
