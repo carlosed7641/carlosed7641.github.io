@@ -61,7 +61,7 @@ export const featuredProject: FeaturedProject = {
   metrics: [
     { value: "5", label: "herramientas acotadas al repositorio" },
     { value: "0", label: "comandos de git ejecutados por el modelo" },
-    { value: "h → min", label: "de horas a minutos por tarea, en un piloto con más de 15 tareas" },
+    { value: "+15", label: "tareas en piloto, de horas a minutos cada una" },
   ],
 };
 
