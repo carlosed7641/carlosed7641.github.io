@@ -61,7 +61,7 @@ export const featuredProject: FeaturedProject = {
   metrics: [
     { value: "5", label: "herramientas acotadas al repositorio" },
     { value: "0", label: "comandos de git ejecutados por el modelo" },
-    { value: "20s", label: "por ticket, del requerimiento al PR" },
+    { value: "h → min", label: "de horas a minutos por tarea, en un piloto con más de 15 tareas" },
   ],
 };
 
@@ -116,7 +116,7 @@ export const experience = [
       "Desarrollé módulos clave como el de señales en vivo y la página de episodios, integrando Mediastream y YouTube.",
       "Implementé lazy loading por secciones en los portales, mejorando el rendimiento y los tiempos de carga.",
       "Desarrollé experiencias interactivas para Gol Caracol, como la landing de sorteos en vivo y el simulador del Mundial 2026, y contribuí a la landing de resultados electorales en tiempo real.",
-      "Propuse y desarrollé DevFlow AI, un agente en Python (Strands Agents, Claude) que convierte tareas de Azure DevOps en Pull Requests, con 5 herramientas restringidas al repositorio y sin que el modelo ejecute git; en un piloto con más de 15 tareas, redujo su desarrollo de horas a minutos.",
+      "Propuse y desarrollé DevFlow AI, un agente (Strands Agents, Claude) que convierte tareas de Azure DevOps en Pull Requests, con 5 herramientas restringidas al repositorio y sin que el modelo ejecute git; en un piloto con más de 15 tareas, redujo su desarrollo de horas a minutos.",
       "Desarrollé Argus, un agente de QA (Strands Agents, Amazon Bedrock) que cruza cada PR con su ticket, ejecuta pruebas con Playwright en un worker Docker aislado y publica un veredicto PASS, FAIL o NEEDS_REVIEW con evidencias; validado en un piloto con más de 10 PRs.",
     ],
   },
@@ -148,7 +148,7 @@ export const toolkit = [
   },
   {
     group: "02 / Backend y datos",
-    items: ["Node.js", "Python", "PostgreSQL", "Supabase", "Prisma", "SQLite"],
+    items: ["Node.js", "PostgreSQL", "Supabase", "Prisma", "SQLite"],
   },
   {
     group: "03 / IA",
