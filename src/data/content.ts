@@ -116,8 +116,8 @@ export const experience = [
       "Desarrollé módulos clave como el de señales en vivo y la página de episodios, integrando Mediastream y YouTube.",
       "Implementé lazy loading por secciones en los portales, mejorando el rendimiento y los tiempos de carga.",
       "Desarrollé experiencias interactivas para Gol Caracol, como la landing de sorteos en vivo y el simulador del Mundial 2026, y contribuí a la landing de resultados electorales en tiempo real.",
-      "Propuse y desarrollé DevFlow AI, un agente (Strands Agents, Claude) que convierte tareas de Azure DevOps en Pull Requests, con 5 herramientas restringidas al repositorio y sin que el modelo ejecute git; en un piloto con más de 15 tareas, redujo su desarrollo de horas a minutos.",
-      "Desarrollé Argus, un agente de QA (Strands Agents, Amazon Bedrock) que cruza cada PR con su ticket, ejecuta pruebas con Playwright en un worker Docker aislado y publica un veredicto PASS, FAIL o NEEDS_REVIEW con evidencias; validado en un piloto con más de 10 PRs.",
+      "Propuse y desarrollé DevFlow AI, un agente (Strands Agents, Claude) que convierte tareas de Azure DevOps en Pull Requests, con 5 herramientas restringidas al repositorio y sin que el modelo ejecute git; en un piloto con más de 15 tareas, redujo su desarrollo de horas a minutos, y documenté su uso para los productores.",
+      "Desarrollo Argus, un agente de QA construido con Spec-Driven Development (SDD) sobre Strands Agents y Amazon Bedrock. Al activarse desde un ticket de Azure DevOps, construye el PR enlazado en contenedores aislados, lo prueba en un navegador real con Playwright y deja en el ticket un veredicto PASS, FAIL o NEEDS REVIEW junto con un PDF con el reporte y las evidencias.",
     ],
   },
   {
